@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "duration": 148,
+    "description": "A thief enters people's dreams to steal secrets.",
+    "poster": "https://yourimageurl.com/inception.jpg",
+    "language": "English"
+  },
+  {
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "duration": 169,
+    "description": "Explorers travel through a wormhole in space.",
+    "poster": "https://yourimageurl.com/interstellar.jpg",
+    "language": "English"
+  }
+]
